@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "description": "Learn API authentication",
+    "createdAt": "2026-02-10T14:59:32.916Z",
+    "updatedAt": "2026-02-10T15:10:52.572Z"
+  },
+  {
+    "id": 2,
+    "description": "Learn API authentication",
+    "status": "todo",
+    "createdAt": "2026-02-10T15:09:42.686Z",
+    "updatedAt": "2026-02-10T15:09:42.725Z"
+  }
+]
